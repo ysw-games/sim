@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "시뮬레이션",
+  "short_name": "시뮬레이션",
+  "description": "공룡 한 무리를 번성시키고, 강어귀 마을을 항구도시로 키우고, 땅을 빚고, 숲을 잇고, 새들의 노래를 지키고, 골짜기의 먹이사슬을 움직입니다. 설치 없이 브라우저에서 바로 됩니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#d9d4c7",
+  "theme_color": "#d9d4c7",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
